@@ -1,0 +1,13 @@
+qr_auth_server/
+*.sqlite3
+*.db
+*.pem
+*.key
+__pycache__/
+.env
+node_modules/
+check_db.py
+fix_usage.py
+patch_*.py
+test_*.py
+清风-API文档*
